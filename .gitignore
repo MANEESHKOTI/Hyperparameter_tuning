@@ -15,13 +15,13 @@ env/
 # Mac System Files
 .DS_Store
 
-# Project Outputs (Generated during execution)
-# The PDF states these are created during execution, so we keep the repo clean.
+# Project Outputs (Strictly strictly ignored as per instructions)
+# The PDF explicitly states these are "created during execution".
 outputs/
 mlruns/
 *.db
 *.png
-results.json
+*.json
 
 # Docker
 .docker/
