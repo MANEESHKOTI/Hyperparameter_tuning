@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env
+
+# IDE Settings (VS Code)
+.vscode/
+
+# Mac System Files
+.DS_Store
+
+# Project Outputs (Generated during execution)
+# The PDF states these are created during execution, so we keep the repo clean.
+outputs/
+mlruns/
+*.db
+*.png
+results.json
+
+# Docker
+.docker/
